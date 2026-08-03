@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
-import aboutDoctorImg from '../public/about-doctor.png'
-import menuBgImg from '../public/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
+import aboutDoctorImg from './assets/about-doctor.png'
+import menuBgImg from './assets/menu-bg.png'
 
 const NAV_LINKS = ['Home', 'About', 'Services', 'Doctors', 'Gallery', 'Contact']
 
@@ -357,12 +357,12 @@ function OverlayMenu({ open, onClose }: { open: boolean; onClose: () => void }) 
   )
 }
 
-import heroBg from '../public/hero-bg.jpg'
-import aboutCouple from '../public/about-couple.jpg'
-import doctor1 from '../public/doctor-1.jpg'
-import doctor2 from '../public/doctor-2.jpg'
-import doctor3 from '../public/doctor-3.jpg'
-import doctor4 from '../public/doctor-4.jpg'
+import heroBg from './assets/hero-bg.jpg'
+import aboutCouple from './assets/about-couple.jpg'
+import doctor1 from './assets/doctor-1.jpg'
+import doctor2 from './assets/doctor-2.jpg'
+import doctor3 from './assets/doctor-3.jpg'
+import doctor4 from './assets/doctor-4.jpg'
 
 const HERO_IMG = heroBg
 const ABOUT_IMG = aboutCouple
