@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
-const aboutDoctorImg = '/about-doctor.png'
-const menuBgImg = '/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
+import aboutDoctorImg from '../public/about-doctor.png'
+import menuBgImg from '../public/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
 
 const NAV_LINKS = ['Home', 'About', 'Services', 'Doctors', 'Gallery', 'Contact']
 
@@ -357,8 +357,15 @@ function OverlayMenu({ open, onClose }: { open: boolean; onClose: () => void }) 
   )
 }
 
-const HERO_IMG = 'https://images.unsplash.com/photo-1583710457367-47de0ea21fef?w=2000&h=1200&fit=crop&auto=format&q=90'
-const ABOUT_IMG = 'https://images.unsplash.com/photo-1741900460437-99811b6d938f?w=900&h=1100&fit=crop&auto=format&q=85'
+import heroBg from '../public/hero-bg.jpg'
+import aboutCouple from '../public/about-couple.jpg'
+import doctor1 from '../public/doctor-1.jpg'
+import doctor2 from '../public/doctor-2.jpg'
+import doctor3 from '../public/doctor-3.jpg'
+import doctor4 from '../public/doctor-4.jpg'
+
+const HERO_IMG = heroBg
+const ABOUT_IMG = aboutCouple
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -1111,10 +1118,10 @@ export default function App() {
               gap: 24,
             }}>
               {[
-                { name: 'Dr. Priya Sharma', role: 'Senior Obstetrician', exp: '18 yrs', img: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=480&fit=crop&auto=format&q=80' },
-                { name: 'Dr. Anita Verma', role: 'Gynecologist', exp: '14 yrs', img: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=480&fit=crop&auto=format&q=80' },
-                { name: 'Dr. Meera Nair', role: 'Neonatologist', exp: '12 yrs', img: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&h=480&fit=crop&auto=format&q=80' },
-                { name: 'Dr. Sunita Rao', role: 'Fertility Specialist', exp: '16 yrs', img: 'https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=400&h=480&fit=crop&auto=format&q=80' },
+                { name: 'Dr. Priya Sharma', role: 'Senior Obstetrician', exp: '18 yrs', img: doctor1 },
+                { name: 'Dr. Anita Verma', role: 'Gynecologist', exp: '14 yrs', img: doctor2 },
+                { name: 'Dr. Meera Nair', role: 'Neonatologist', exp: '12 yrs', img: doctor3 },
+                { name: 'Dr. Sunita Rao', role: 'Fertility Specialist', exp: '16 yrs', img: doctor4 },
               ].map(({ name, role, exp, img }) => (
                 <div
                   key={name}
