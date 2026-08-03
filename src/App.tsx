@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
-import aboutDoctorImg from '../public/about-doctor.png'
-import menuBgImg from '../public/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
+const aboutDoctorImg = '/about-doctor.png'
+const menuBgImg = '/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
 
 const NAV_LINKS = ['Home', 'About', 'Services', 'Doctors', 'Gallery', 'Contact']
 
