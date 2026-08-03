@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
+import aboutDoctorImg from '../public/about-doctor.png'
+import menuBgImg from '../public/menu-bg.png'
 
 const NAV_LINKS = ['Home', 'About', 'Services', 'Doctors', 'Gallery', 'Contact']
 
@@ -85,7 +87,7 @@ function OverlayMenu({ open, onClose }: { open: boolean; onClose: () => void }) 
         style={{
           position: 'absolute',
           inset: 0,
-          backgroundImage: 'url(/menu-bg.png)',
+          backgroundImage: `url(${menuBgImg})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -1012,7 +1014,7 @@ export default function App() {
               backgroundColor: '#e8d4c8',
             }}>
               <img
-                src="/about-doctor.png"
+                src={aboutDoctorImg}
                 alt="Guru Shree Hospital doctor with patient"
                 style={{
                   width: '100%',
