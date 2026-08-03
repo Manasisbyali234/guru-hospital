@@ -1,0 +1,10 @@
+{
+  "description": "Experience a premium maternity care platform that offers seamless appointment booking and informative resources for expectant mothers, ensuring a nurturing journey.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
