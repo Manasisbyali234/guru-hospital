@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import aboutDoctorImg from '../public/about-doctor.png'
-import menuBgImg from '../public/menu-bg.png'
+import menuBgImg from '../public/bc3abd2c-7eba-4395-b0e7-f128fb704f2c.png'
 
 const NAV_LINKS = ['Home', 'About', 'Services', 'Doctors', 'Gallery', 'Contact']
 
@@ -357,11 +357,8 @@ function OverlayMenu({ open, onClose }: { open: boolean; onClose: () => void }) 
   )
 }
 
-const HERO_IMG =
-  'https://images.unsplash.com/photo-1583710457367-47de0ea21fef?w=2000&h=1200&fit=crop&auto=format&q=90'
-
-const ABOUT_IMG =
-  'https://images.unsplash.com/photo-1741900460437-99811b6d938f?w=900&h=1100&fit=crop&auto=format&q=85'
+const HERO_IMG = 'https://images.unsplash.com/photo-1583710457367-47de0ea21fef?w=2000&h=1200&fit=crop&auto=format&q=90'
+const ABOUT_IMG = 'https://images.unsplash.com/photo-1741900460437-99811b6d938f?w=900&h=1100&fit=crop&auto=format&q=85'
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
